@@ -1,0 +1,25 @@
+<section class="page" id="page-meetings">
+    <div class="page-header"><div><h1 class="page-title">Meetings</h1><p class="page-subtitle">Record your attendance</p></div></div>
+    <div class="stats-grid small">
+      <div class="stat-card"><div class="stat-icon"><i class="bx bx-video-recording"></i></div><div class="stat-info"><span class="stat-value">6</span><span class="stat-label">Total</span></div></div>
+      <div class="stat-card"><div class="stat-icon grn"><i class="bx bx-check-circle"></i></div><div class="stat-info"><span class="stat-value">5</span><span class="stat-label">Attended</span></div></div>
+      <div class="stat-card"><div class="stat-icon red"><i class="bx bx-x-circle"></i></div><div class="stat-info"><span class="stat-value">1</span><span class="stat-label">Absent</span></div></div>
+    </div>
+    <div class="toast-msg" id="meetingsToast"></div>
+    <div class="meeting-actions">
+      <button class="btn btn-primary btn-lg" id="startBtn"><i class="bx bx-circle"></i> Start Meeting</button>
+    </div>
+    <div class="rec-bar hidden" id="recBar">
+      <div class="rec-pulse"></div>
+      <span class="rec-time" id="recTime">00:00</span>
+      <button class="btn btn-sm btn-danger" id="stopBtn"><i class="bx bx-stop"></i> Stop</button>
+    </div>
+    <div class="card-custom mt-3">
+      <div class="card-custom-header"><span><i class="bx bx-history"></i> Meeting History</span></div>
+      <div class="card-custom-body" id="meetingsList">
+        <div class="m-item"><div class="m-icon"><i class="bx bx-video-recording"></i></div><div class="m-info"><strong>Sprint Planning</strong><div class="txt-muted">Jun 20 &middot; 45m</div></div><span class="m-status attended">Attended</span></div>
+        <div class="m-item"><div class="m-icon"><i class="bx bx-video-recording"></i></div><div class="m-info"><strong>Design Review</strong><div class="txt-muted">Jun 18 &middot; 32m</div></div><span class="m-status attended">Attended</span></div>
+        <div class="m-item"><div class="m-icon"><i class="bx bx-video-recording"></i></div><div class="m-info"><strong>Daily Standup</strong><div class="txt-muted">Jun 17 &middot; 15m</div></div><span class="m-status attended">Attended</span></div>
+      </div>
+    </div>
+  </section>

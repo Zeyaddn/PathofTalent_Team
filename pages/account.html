@@ -1,0 +1,45 @@
+<section class="page" id="page-account">
+    <div class="page-header"><div><h1 class="page-title">My Account</h1><p class="page-subtitle">Manage your profile and credentials</p></div></div>
+    <div class="stats-grid small thirds">
+      <div class="stat-card"><div class="stat-icon pri"><i class="bx bx-task"></i></div><div class="stat-info"><span class="stat-value">8</span><span class="stat-label">Tasks Done</span></div></div>
+      <div class="stat-card"><div class="stat-icon grn"><i class="bx bxs-star"></i></div><div class="stat-info"><span class="stat-value">4.2</span><span class="stat-label">Avg Score</span></div></div>
+      <div class="stat-card"><div class="stat-icon ora"><i class="bx bx-calendar"></i></div><div class="stat-info"><span class="stat-value">6m</span><span class="stat-label">Member Since</span></div></div>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-7">
+        <div class="card-custom">
+          <div class="card-custom-header"><span><i class="bx bx-user"></i> Profile Information</span></div>
+          <div class="card-custom-body">
+            <div class="toast-msg" id="accountToast"></div>
+            <div class="form-group"><label class="form-label">Full Name</label><input class="form-control" id="accName" value="Ahmed Ali"></div>
+            <div class="form-group"><label class="form-label">Email</label><input class="form-control" id="accEmail" value="ahmed.ali@pathoftalent.com"></div>
+            <div class="row g-2">
+              <div class="col-6"><div class="form-group"><label class="form-label">Role</label><input class="form-control" id="accRole" value="UI/UX Designer"></div></div>
+              <div class="col-6"><div class="form-group"><label class="form-label">Team</label><select class="form-select" id="accTeam"><option>Design</option><option selected>Development</option><option>Marketing</option><option>Management</option></select></div></div>
+            </div>
+            <div class="form-group"><label class="form-label">Specialization</label><input class="form-control" id="accSpec" value="User Interface &amp; Experience"></div>
+            <button class="btn btn-primary mt-2" id="saveAccountBtn"><i class="bx bx-check-circle"></i> Save Changes</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="card-custom">
+          <div class="card-custom-header"><span><i class="bx bx-lock"></i> Change Password</span></div>
+          <div class="card-custom-body">
+            <div class="form-group"><label class="form-label">New Password</label><input class="form-control" id="accPass" type="password" placeholder="Enter new password"></div>
+            <div class="form-group"><label class="form-label">Confirm Password</label><input class="form-control" id="accPassConfirm" type="password" placeholder="Confirm new password"></div>
+            <button class="btn btn-primary mt-2" id="savePassBtn"><i class="bx bx-lock"></i> Update Password</button>
+          </div>
+        </div>
+        <div class="card-custom mt-3">
+          <div class="card-custom-header"><span><i class="bx bx-info-circle"></i> Account Info</span></div>
+          <div class="card-custom-body">
+            <div class="detail-row"><span>Joined</span><span class="detail-val">Jan 2026</span></div>
+            <div class="detail-row"><span>Last Login</span><span class="detail-val">Today at 9:30 AM</span></div>
+            <div class="detail-row"><span>Account Type</span><span class="detail-val">Student</span></div>
+            <div class="detail-row"><span>Team Role</span><span class="detail-val">Member</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>

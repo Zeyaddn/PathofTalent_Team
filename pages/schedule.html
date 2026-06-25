@@ -1,0 +1,34 @@
+<section class="page" id="page-schedule">
+    <div class="page-header"><div><h1 class="page-title">Schedule</h1><p class="page-subtitle">Calendar, deadlines & events</p></div></div>
+    <div class="cal-wrap">
+      <div class="cal-header">
+        <button class="cal-nav" id="calPrev"><i class="bx bx-chevron-left"></i></button>
+        <span class="cal-title" id="calTitle"></span>
+        <button class="cal-nav" id="calNext"><i class="bx bx-chevron-right"></i></button>
+      </div>
+      <div class="cal-days">
+        <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+    </div>
+    <div class="row g-3 mt-3">
+      <div class="col-lg-7">
+        <div class="card-custom">
+          <div class="card-custom-header"><span><i class="bx bx-list-ul"></i> Upcoming Events</span></div>
+          <div class="card-custom-body" id="calEvents"></div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="card-custom">
+          <div class="card-custom-header"><span><i class="bx bx-plus-circle"></i> Quick Add</span></div>
+          <div class="card-custom-body">
+            <div class="form-group"><label class="form-label">Event Title</label><input class="form-control" id="eventTitle" placeholder="e.g. Sprint Review"></div>
+            <div class="form-group"><label class="form-label">Date</label><input class="form-control" id="eventDate" type="date"></div>
+            <div class="form-group"><label class="form-label">Type</label><select class="form-select" id="eventType"><option value="meeting">Meeting</option><option value="deadline">Deadline</option><option value="task">Task</option></select></div>
+            <button class="btn btn-primary mt-2" id="addEventBtn"><i class="bx bx-plus"></i> Add Event</button>
+            <div class="toast-msg mt-2" id="scheduleToast"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>

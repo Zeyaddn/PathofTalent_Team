@@ -1,0 +1,38 @@
+<section class="page" id="page-help">
+    <div class="page-header"><div><h1 class="page-title">Help Center</h1><p class="page-subtitle">Find answers and contact support</p></div></div>
+    <div class="row g-3">
+      <div class="col-lg-7">
+        <div class="card-custom">
+          <div class="card-custom-header"><span><i class="bx bx-question-mark"></i> Frequently Asked Questions</span></div>
+          <div class="card-custom-body">
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><i class="bx bx-task"></i><span>How do I submit a task?</span><i class="bx bx-chevron-down"></i></div><div class="faq-a">Go to <strong>My Tasks</strong>, choose from the <strong>New</strong> tab, upload your files and a comment, then click <strong>Submit</strong>. The task moves to Under Review.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><i class="bx bx-video-recording"></i><span>How do I record a meeting?</span><i class="bx bx-chevron-down"></i></div><div class="faq-a">Click <strong>Start Meeting</strong> on the Meetings page. Your camera activates. Press <strong>Stop</strong> when done; it auto-logs as Attended.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><i class="bx bxs-star"></i><span>How are ratings calculated?</span><i class="bx bx-chevron-down"></i></div><div class="faq-a">Each completed task gets a 1–5 score from the evaluator. Your average is shown on the <strong>Rating</strong> page and updates after each review.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><i class="bx bx-line-chart"></i><span>What is the performance page?</span><i class="bx bx-chevron-down"></i></div><div class="faq-a">It shows a leaderboard with all team members' scores in a challenge-style animation, followed by detailed cards.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><i class="bx bx-wallet"></i><span>How does the budget work?</span><i class="bx bx-chevron-down"></i></div><div class="faq-a"><strong>Your Paid</strong> is your stipend. <strong>Total Team Paid</strong> is all team expenses. <strong>Remaining</strong> is what's left of the E£5,000 budget.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><i class="bx bx-download"></i><span>Can I download my certificate?</span><i class="bx bx-chevron-down"></i></div><div class="faq-a">Yes! A download button will appear on your <strong>Certificate</strong> page once you complete the program.</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="card-custom">
+          <div class="card-custom-header"><span><i class="bx bx-headphone"></i> Contact Support</span></div>
+          <div class="card-custom-body">
+            <div class="toast-msg" id="helpToast"></div>
+            <div class="form-group"><label class="form-label">Subject</label><input class="form-control" id="helpSub" placeholder="What is this about?"></div>
+            <div class="form-group"><label class="form-label">Message</label><textarea class="form-control" rows="4" id="helpMsg" placeholder="Describe your issue in detail..."></textarea></div>
+            <button class="btn btn-primary mt-2" id="sendHelpBtn"><i class="bx bx-send"></i> Send Message</button>
+          </div>
+        </div>
+        <div class="card-custom mt-3">
+          <div class="card-custom-header"><span><i class="bx bx-link"></i> Quick Links</span></div>
+          <div class="card-custom-body">
+            <div class="help-item" onclick="showPage('tasks')"><i class="bx bx-task"></i><span>Go to My Tasks</span><i class="bx bx-chevron-right"></i></div>
+            <div class="help-item" onclick="showPage('meetings')"><i class="bx bx-video-recording"></i><span>Go to Meetings</span><i class="bx bx-chevron-right"></i></div>
+            <div class="help-item" onclick="showPage('rating')"><i class="bx bxs-star"></i><span>Go to Rating</span><i class="bx bx-chevron-right"></i></div>
+            <div class="help-item" onclick="showPage('finances')"><i class="bx bx-wallet"></i><span>Go to Finances</span><i class="bx bx-chevron-right"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>

@@ -1,0 +1,38 @@
+<section class="page" id="page-settings">
+    <div class="page-header"><div><h1 class="page-title">Settings</h1><p class="page-subtitle">Customize your experience</p></div></div>
+    <div class="row g-3">
+      <div class="col-lg-6">
+        <div class="card-custom">
+          <div class="card-custom-header"><span><i class="bx bx-slider-alt"></i> Preferences</span></div>
+          <div class="card-custom-body">
+            <div class="toast-msg" id="settingsToast"></div>
+            <div class="setting-item"><span><i class="bx bx-moon"></i> Dark Theme</span><label class="switch"><input type="checkbox" id="pageThemeToggle" checked><span class="slider"></span></label></div>
+            <div class="setting-item"><span><i class="bx bx-bell"></i> Push Notifications</span><label class="switch"><input type="checkbox" id="setNotif" checked><span class="slider"></span></label></div>
+            <div class="setting-item"><span><i class="bx bx-envelope"></i> Email Reports</span><label class="switch"><input type="checkbox" id="setEmail"><span class="slider"></span></label></div>
+            <div class="setting-item"><span><i class="bx bx-globe"></i> Language</span><select class="form-select form-select-sm" id="setLang" style="width:auto"><option>English</option><option>Arabic</option></select></div>
+            <div class="setting-item"><span><i class="bx bx-time-five"></i> Timezone</span><select class="form-select form-select-sm" id="setTz" style="width:auto"><option>UTC+2 Cairo</option><option>UTC+3 Riyadh</option></select></div>
+            <button class="btn btn-primary mt-2" id="saveSettingsBtn"><i class="bx bx-check"></i> Save Settings</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card-custom">
+          <div class="card-custom-header"><span><i class="bx bx-palette"></i> Appearance</span></div>
+          <div class="card-custom-body">
+            <p class="txt-muted" style="font-size:13px">Choose how the interface looks and feels.</p>
+            <div class="setting-item"><span><i class="bx bx-grid"></i> Compact Mode</span><label class="switch"><input type="checkbox" id="setCompact"><span class="slider"></span></label></div>
+            <div class="setting-item"><span><i class="bx bx-font-size"></i> Font Size</span><select class="form-select form-select-sm" id="setFont" style="width:auto"><option>Small</option><option selected>Medium</option><option>Large</option></select></div>
+            <div class="setting-item"><span><i class="bx bx-color"></i> Accent Color</span><select class="form-select form-select-sm" id="setAccent" style="width:auto"><option>Purple</option><option>Blue</option><option>Green</option></select></div>
+          </div>
+        </div>
+        <div class="card-custom mt-3">
+          <div class="card-custom-header"><span><i class="bx bx-data"></i> Data & Privacy</span></div>
+          <div class="card-custom-body">
+            <div class="setting-item"><span><i class="bx bx-show"></i> Show Online Status</span><label class="switch"><input type="checkbox" checked><span class="slider"></span></label></div>
+            <div class="setting-item"><span><i class="bx bx-trash"></i> Export My Data</span><button class="btn btn-secondary btn-sm" onclick="alert('Data export started (demo)')">Export</button></div>
+            <div class="setting-item"><span><i class="bx bx-trash-alt"></i> Delete Account</span><button class="btn btn-sm btn-danger" onclick="if(confirm('Are you sure?')) alert('Account deleted (demo)')">Delete</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>

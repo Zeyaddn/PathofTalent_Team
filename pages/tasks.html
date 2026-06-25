@@ -1,0 +1,108 @@
+<section class="page" id="page-tasks">
+    <div class="page-header"><div><h1 class="page-title">My Tasks</h1><p class="page-subtitle">Submit your work and track progress</p></div></div>
+    <div class="tasks-tabs">
+      <button class="tasks-tab active" data-tab="new">New <span class="tab-count">3</span></button>
+      <button class="tasks-tab" data-tab="review">Under Review <span class="tab-count">2</span></button>
+      <button class="tasks-tab" data-tab="completed">Completed <span class="tab-count">3</span></button>
+    </div>
+    <div class="tasks-panel active" id="panel-new">
+      <div class="task-card new" data-id="0">
+        <div class="task-badge pending">New</div>
+        <div class="task-body">
+          <h3 class="task-title">Homepage Hero Section</h3>
+          <div class="task-req"><strong><i class="bx bx-file"></i> Requirements:</strong>Design a responsive hero section with CTA button, background illustration, and headline using brand colors.</div>
+          <div class="task-submit">
+            <input type="file" class="task-file-input" multiple accept="image/*,.pdf" hidden>
+            <div class="task-file-previews" id="taskPreviews-0"></div>
+            <div class="task-submit-row">
+              <button class="btn btn-outline btn-sm task-attach-btn"><i class="bx bx-paperclip"></i> Attach</button>
+              <textarea class="form-control" rows="1" placeholder="Optional comment..."></textarea>
+              <button class="btn btn-primary btn-sm submit-btn"><i class="bx bx-send"></i> Submit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="task-card new" data-id="1">
+        <div class="task-badge pending">New</div>
+        <div class="task-body">
+          <h3 class="task-title">Dashboard Analytics</h3>
+          <div class="task-req"><strong><i class="bx bx-file"></i> Requirements:</strong>Create analytics widgets for user stats, conversion rates, and revenue charts.</div>
+          <div class="task-submit">
+            <input type="file" class="task-file-input" multiple accept="image/*,.pdf" hidden>
+            <div class="task-file-previews" id="taskPreviews-1"></div>
+            <div class="task-submit-row">
+              <button class="btn btn-outline btn-sm task-attach-btn"><i class="bx bx-paperclip"></i> Attach</button>
+              <textarea class="form-control" rows="1" placeholder="Optional comment..."></textarea>
+              <button class="btn btn-primary btn-sm submit-btn"><i class="bx bx-send"></i> Submit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="task-card new" data-id="2">
+        <div class="task-badge pending">New</div>
+        <div class="task-body">
+          <h3 class="task-title">Mobile Navigation Menu</h3>
+          <div class="task-req"><strong><i class="bx bx-file"></i> Requirements:</strong>Design a hamburger menu with smooth animations and dropdown items for mobile.</div>
+          <div class="task-submit">
+            <input type="file" class="task-file-input" multiple accept="image/*,.pdf" hidden>
+            <div class="task-file-previews" id="taskPreviews-2"></div>
+            <div class="task-submit-row">
+              <button class="btn btn-outline btn-sm task-attach-btn"><i class="bx bx-paperclip"></i> Attach</button>
+              <textarea class="form-control" rows="1" placeholder="Optional comment..."></textarea>
+              <button class="btn btn-primary btn-sm submit-btn"><i class="bx bx-send"></i> Submit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tasks-panel" id="panel-review">
+      <div class="task-card review" data-id="3">
+        <div class="task-badge ora">Under Review</div>
+        <div class="task-body">
+          <h3 class="task-title">User Flow Charts</h3>
+          <div class="task-meta"><i class="bx bx-calendar"></i> Submitted Jun 20</div>
+          <div class="task-files"><span class="task-file"><i class="bx bx-file"></i> user-flows.drawio</span></div>
+          <div class="comment-box"><i class="bx bxs-quote-left"></i> Mapped all user journeys for onboarding</div>
+          <div class="waiting-badge"><i class="bx bx-hourglass"></i> Waiting for evaluation</div>
+        </div>
+      </div>
+      <div class="task-card review" data-id="4">
+        <div class="task-badge ora">Under Review</div>
+        <div class="task-body">
+          <h3 class="task-title">API Integration Module</h3>
+          <div class="task-meta"><i class="bx bx-calendar"></i> Submitted Jun 18</div>
+          <div class="task-files"><span class="task-file"><i class="bx bx-code-alt"></i> api-module.js</span><span class="task-file"><i class="bx bx-archive"></i> tests.zip</span></div>
+          <div class="comment-box"><i class="bx bxs-quote-left"></i> Added error handling and unit tests</div>
+          <div class="waiting-badge"><i class="bx bx-hourglass"></i> Waiting for evaluation</div>
+        </div>
+      </div>
+    </div>
+    <div class="tasks-panel" id="panel-completed">
+      <div class="task-card done" data-id="5">
+        <div class="task-badge grn">Completed</div>
+        <div class="task-body">
+          <div class="title-row"><h3 class="task-title">Homepage Redesign</h3><div class="rating-badge"><i class="bx bxs-star"></i> 5/5</div></div>
+          <div class="task-meta"><i class="bx bx-calendar"></i> Reviewed Jun 19</div>
+          <div class="task-files"><span class="task-file"><i class="bx bx-image"></i> homepage-v2.fig</span><span class="task-file"><i class="bx bxs-file"></i> preview.pdf</span></div>
+          <div class="feedback-box"><i class="bx bx-comment"></i> Excellent work! Clean and pixel perfect.</div>
+        </div>
+      </div>
+      <div class="task-card done" data-id="6">
+        <div class="task-badge grn">Completed</div>
+        <div class="task-body">
+          <div class="title-row"><h3 class="task-title">Wireframes v2</h3><div class="rating-badge"><i class="bx bxs-star"></i> 4/5</div></div>
+          <div class="task-meta"><i class="bx bx-calendar"></i> Reviewed Jun 16</div>
+          <div class="task-files"><span class="task-file"><i class="bx bx-image"></i> wireframes-v2.png</span></div>
+          <div class="feedback-box"><i class="bx bx-comment"></i> Good structure, adjust mobile spacing.</div>
+        </div>
+      </div>
+      <div class="task-card done" data-id="7">
+        <div class="task-badge grn">Completed</div>
+        <div class="task-body">
+          <div class="title-row"><h3 class="task-title">Design System Audit</h3><div class="rating-badge"><i class="bx bxs-star"></i> 4/5</div></div>
+          <div class="task-meta"><i class="bx bx-calendar"></i> Reviewed Jun 12</div>
+          <div class="feedback-box"><i class="bx bx-comment"></i> Thorough audit, fix button colors.</div>
+        </div>
+      </div>
+    </div>
+  </section>
